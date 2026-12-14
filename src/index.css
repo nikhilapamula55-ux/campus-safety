@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Distinct, vibrant yet professional light page atmospheres per module */
+.bg-page-sos {
+  background-color: #fde9e7;
+  background-image:
+    radial-gradient(at 6% 4%, rgba(248, 113, 113, 0.24) 0px, transparent 48%),
+    radial-gradient(at 94% 12%, rgba(251, 146, 60, 0.16) 0px, transparent 44%),
+    radial-gradient(at 50% 95%, rgba(254, 202, 202, 0.35) 0px, transparent 52%),
+    radial-gradient(rgba(220, 38, 38, 0.1) 1.2px, transparent 1.2px),
+    linear-gradient(165deg, #fff1ef 0%, #fde6e3 42%, #f5f7fb 100%);
+  background-size: auto, auto, auto, 24px 24px, auto;
+}
+
+.bg-page-admin {
+  background-color: #e4eef9;
+  background-image:
+    radial-gradient(at 8% 6%, rgba(59, 130, 246, 0.22) 0px, transparent 50%),
+    radial-gradient(at 92% 14%, rgba(20, 184, 166, 0.16) 0px, transparent 45%),
+    radial-gradient(at 60% 92%, rgba(191, 219, 254, 0.35) 0px, transparent 50%),
+    linear-gradient(to right, rgba(30, 64, 175, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 64, 175, 0.06) 1px, transparent 1px),
+    linear-gradient(165deg, #ebf3fc 0%, #deeaf8 48%, #eff4fa 100%);
+  background-size: auto, auto, auto, 32px 32px, 32px 32px, auto;
+}
+
+.bg-page-history {
+  background-color: #e9ebf8;
+  background-image:
+    radial-gradient(at 10% 8%, rgba(99, 102, 241, 0.22) 0px, transparent 50%),
+    radial-gradient(at 90% 14%, rgba(168, 85, 247, 0.13) 0px, transparent 44%),
+    radial-gradient(at 50% 92%, rgba(199, 210, 254, 0.36) 0px, transparent 52%),
+    repeating-linear-gradient(0deg, rgba(79, 70, 229, 0.055) 0px, rgba(79, 70, 229, 0.055) 1px, transparent 1px, transparent 28px),
+    linear-gradient(165deg, #f0f1fb 0%, #e4e7f7 50%, #f3f5fa 100%);
+}
+
+.bg-page-first-aid {
+  background-color: #e1f5ec;
+  background-image:
+    radial-gradient(at 8% 8%, rgba(16, 185, 129, 0.22) 0px, transparent 50%),
+    radial-gradient(at 92% 14%, rgba(20, 184, 166, 0.18) 0px, transparent 45%),
+    radial-gradient(at 50% 92%, rgba(167, 243, 208, 0.36) 0px, transparent 52%),
+    radial-gradient(rgba(5, 150, 105, 0.11) 1.3px, transparent 1.3px),
+    linear-gradient(165deg, #ecfaf3 0%, #dcf3e9 48%, #f1f9f6 100%);
+  background-size: auto, auto, auto, 22px 22px, auto;
+}
+
+.bg-page-helplines {
+  background-color: #e0f1fb;
+  background-image:
+    radial-gradient(at 10% 8%, rgba(14, 165, 233, 0.22) 0px, transparent 50%),
+    radial-gradient(at 90% 14%, rgba(6, 182, 212, 0.18) 0px, transparent 46%),
+    radial-gradient(at 50% 92%, rgba(186, 230, 253, 0.36) 0px, transparent 52%),
+    linear-gradient(135deg, rgba(2, 132, 199, 0.05) 25%, transparent 25%, transparent 50%, rgba(2, 132, 199, 0.05) 50%, rgba(2, 132, 199, 0.05) 75%, transparent 75%, transparent),
+    linear-gradient(165deg, #eaf6fd 0%, #dbeff9 48%, #eef6fb 100%);
+  background-size: auto, auto, auto, 36px 36px, auto;
+}

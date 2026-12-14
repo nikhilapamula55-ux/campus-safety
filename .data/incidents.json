@@ -1,0 +1,22 @@
+[
+  {
+    "id": "GIST-0814-NEGD",
+    "category": "medical",
+    "status": "alerted",
+    "assignedUnit": "Unassigned",
+    "premiseId": "custom-pin",
+    "premiseName": "Geethanjali Institute Campus",
+    "floorRoom": "",
+    "location": {
+      "lat": 14.4,
+      "lng": 79.9
+    },
+    "locationSource": "campus_block",
+    "reporterName": "Anonymous Campus Reporter",
+    "reporterPhone": "9876543210",
+    "notes": "",
+    "responderNote": "",
+    "createdAt": "2026-12-13T08:14:45.799Z",
+    "updatedAt": "2026-12-13T08:14:45.799Z"
+  }
+]
